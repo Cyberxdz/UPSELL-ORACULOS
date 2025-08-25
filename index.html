@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oráculos e Ferramentas para Desenvolver sua Mediunidade - Oferta Especial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Utmfy Pixel -->
+    <script>
+      window.pixelId = "68a8ff4638b56c50ca53fb4a";
+      var a = document.createElement("script");
+      a.setAttribute("async", "");
+      a.setAttribute("defer", "");
+      a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+      document.head.appendChild(a);
+    </script>
+
+    <!-- Utmfy UTMs -->
+    <script
+      src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+      data-utmify-prevent-xcod-sck
+      data-utmify-prevent-subids
+      async
+      defer
+    ></script>
+    
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        background: linear-gradient(135deg, #1a0b2e 0%, #2d1b69 35%, #3730a3 100%);
+        color: white;
+        min-height: 100vh;
+        position: relative;
+        overflow-x: hidden;
+      }
+
+      body::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: 
+          radial-gradient(circle at 20% 30%, rgba(147, 51, 234, 0.1) 0%, transparent 50%),
+          radial-gradient(circle at 80% 70%, rgba(59, 130, 246, 0.1) 0%, transparent 50%),
+          radial-gradient(circle at 40% 80%, rgba(139, 92, 246, 0.1) 0%, transparent 50%);
+        pointer-events: none;
+        z-index: -1;
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      .header {
+        text-align: center;
+        margin-bottom: 40px;
+        animation: fadeInUp 1s ease-out;
+      }
+
+      .headline {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #fbbf24;
+        text-shadow: 0 4px 8px rgba(251, 191, 36, 0.3);
+        line-height: 1.2;
+      }
+
+      .subtitle {
+        font-size: 1.3rem;
+        color: #e5e7eb;
+        font-weight: 400;
+        line-height: 1.6;
+        margin-bottom: 30px;
+      }
+
+      .product-image {
+        text-align: center;
+        margin: 40px 0;
+        animation: fadeInUp 1s ease-out 0.3s both;
+      }
+
+      .product-image img {
+        max-width: 400px;
+        width: 100%;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        filter: drop-shadow(0 0 20px rgba(147, 51, 234, 0.3));
+      }
+
+      .benefits {
+        background: linear-gradient(135deg, rgba(30, 58, 138, 0.2), rgba(91, 33, 182, 0.2));
+        border: 1px solid rgba(147, 51, 234, 0.3);
+        border-radius: 20px;
+        padding: 40px;
+        margin: 40px 0;
+        backdrop-filter: blur(10px);
+        animation: fadeInUp 1s ease-out 0.6s both;
+      }
+
+      .benefits-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 2rem;
+        color: #fbbf24;
+        margin-bottom: 30px;
+        text-align: center;
+      }
+
+      .benefit-item {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 20px;
+        padding: 15px 0;
+        border-bottom: 1px solid rgba(147, 51, 234, 0.1);
+      }
+
+      .benefit-item:last-child {
+        border-bottom: none;
+      }
+
+      .benefit-icon {
+        color: #fbbf24;
+        margin-right: 15px;
+        font-size: 1.5rem;
+        flex-shrink: 0;
+      }
+
+      .benefit-text {
+        font-size: 1.1rem;
+        line-height: 1.6;
+        color: #e5e7eb;
+      }
+
+      .value-box {
+        background: linear-gradient(135deg, rgba(220, 38, 38, 0.2), rgba(239, 68, 68, 0.2));
+        border: 2px solid #dc2626;
+        border-radius: 20px;
+        padding: 30px;
+        margin: 40px 0;
+        text-align: center;
+        animation: pulse 2s infinite;
+      }
+
+      .original-price {
+        font-size: 1.2rem;
+        color: #fca5a5;
+        text-decoration: line-through;
+        margin-bottom: 10px;
+      }
+
+      .current-price {
+        font-family: 'Playfair Display', serif;
+        font-size: 3rem;
+        font-weight: 700;
+        color: #10b981;
+        margin-bottom: 15px;
+      }
+
+      .urgency {
+        background: rgba(239, 68, 68, 0.1);
+        border: 1px solid #dc2626;
+        border-radius: 15px;
+        padding: 25px;
+        margin: 30px 0;
+        text-align: center;
+        animation: fadeInUp 1s ease-out 0.9s both;
+      }
+
+      .urgency-text {
+        font-size: 1.1rem;
+        color: #fbbf24;
+        font-weight: 600;
+      }
+
+      .cta-button {
+        background: linear-gradient(135deg, #10b981, #059669);
+        color: white;
+        font-size: 1.3rem;
+        font-weight: 700;
+        padding: 20px 40px;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-block;
+        width: 100%;
+        text-align: center;
+        margin: 30px 0;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 30px rgba(16, 185, 129, 0.4);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        animation: fadeInUp 1s ease-out 1.2s both;
+      }
+
+      .cta-button:hover {
+        background: linear-gradient(135deg, #059669, #047857);
+        transform: translateY(-3px);
+        box-shadow: 0 15px 40px rgba(16, 185, 129, 0.6);
+      }
+
+      .guarantee {
+        text-align: center;
+        margin: 40px 0;
+        padding: 30px;
+        background: rgba(30, 58, 138, 0.1);
+        border-radius: 15px;
+        animation: fadeInUp 1s ease-out 1.5s both;
+      }
+
+      .guarantee-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.5rem;
+        color: #fbbf24;
+        margin-bottom: 15px;
+      }
+
+      .guarantee-text {
+        color: #e5e7eb;
+        line-height: 1.6;
+      }
+
+      .decorative-divider {
+        text-align: center;
+        margin: 40px 0;
+        color: #9333ea;
+        font-size: 2rem;
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes pulse {
+        0%, 100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.02);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          padding: 15px;
+        }
+        
+        .headline {
+          font-size: 2rem;
+        }
+        
+        .subtitle {
+          font-size: 1.1rem;
+        }
+        
+        .current-price {
+          font-size: 2.5rem;
+        }
+        
+        .benefits {
+          padding: 25px;
+        }
+        
+        .cta-button {
+          font-size: 1.1rem;
+          padding: 18px 30px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <div class="header">
+        <h1 class="headline">
+          🔮 Espere! Não finalize ainda…
+        </h1>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 600; color: #fbbf24; text-shadow: 0 2px 4px rgba(251, 191, 36, 0.3); line-height: 1.3; margin-bottom: 20px;">
+          Seu desenvolvimento pode ser ainda mais rápido e profundo com esta oferta exclusiva!
+        </h2>
+        </h1>
+        <p class="subtitle">
+          ✨ Descubra como usar <strong>tarô, pêndulo, baralho cigano, runas</strong> e outras ferramentas sagradas para ampliar sua intuição e conexão espiritual de forma prática e eficaz.
+        </p>
+      </div>
+
+      <!-- Product Image -->
+      <div class="product-image">
+        <img src="http://blackbotoficial.com/wp-content/uploads/2025/08/ChatGPT-Image-25-de-ago.-de-2025-14_40_58.png" alt="Oráculos e Ferramentas para Desenvolver sua Mediunidade" />
+      </div>
+
+      <div class="decorative-divider">⭐ ✨ 🌙 ✨ ⭐</div>
+
+      <!-- Benefits Section -->
+      <div class="benefits">
+        <h2 class="benefits-title">🌟 O que você vai descobrir:</h2>
+        
+        <div class="benefit-item">
+          <div class="benefit-icon">🔮</div>
+          <div class="benefit-text">
+            <strong>Como cada ferramenta pode acelerar seu autoconhecimento</strong> - Aprenda a usar tarô, runas, pêndulo e baralho cigano para acessar respostas que estão dentro de você.
+          </div>
+        </div>
+        
+        <div class="benefit-item">
+          <div class="benefit-icon">📚</div>
+          <div class="benefit-text">
+            <strong>Aplicação prática sem precisar ser "expert"</strong> - Métodos simples e diretos que qualquer pessoa pode usar, mesmo sendo iniciante no mundo espiritual.
+          </div>
+        </div>
+        
+        <div class="benefit-item">
+          <div class="benefit-icon">🎯</div>
+          <div class="benefit-text">
+            <strong>Como usar os oráculos para confirmar sinais e intuições</strong> - Pare de duvidar dos seus pressentimentos e aprenda a validá-los com técnicas comprovadas.
+          </div>
+        </div>
+        
+        <div class="benefit-item">
+          <div class="benefit-icon">🛡️</div>
+          <div class="benefit-text">
+            <strong>Mais segurança e clareza no seu caminho espiritual</strong> - Desenvolva confiança nas suas habilidades mediúnicas com ferramentas que te guiarão com precisão.
+          </div>
+        </div>
+        
+        <div class="benefit-item">
+          <div class="benefit-icon">🌙</div>
+          <div class="benefit-text">
+            <strong>Conexão profunda com sua intuição</strong> - Desperte e amplifique seus dons naturais de forma segura e gradual, respeitando seu próprio ritmo.
+          </div>
+        </div>
+      </div>
+
+      <!-- Value Box -->
+      <div class="value-box">
+        <div class="original-price">De R$ 97,00</div>
+        <div class="current-price">R$ 27,90</div>
+        <p style="color: #fbbf24; font-weight: 600; font-size: 1.2rem;">
+          💎 Oferta exclusiva disponível apenas AGORA!
+        </p>
+      </div>
+
+      <!-- CTA Button -->
+      <a href="https://pay.cakto.com.br/pvx8zg2_542124" class="cta-button">
+        🌟 Sim, quero adicionar os Oráculos e Ferramentas ao meu desenvolvimento! 🌟
+      </a>
+
+      <!-- Urgency -->
+      <div class="urgency">
+        <p class="urgency-text">
+          ⚡ ATENÇÃO: Esta é uma oferta única e especial!<br>
+          Depois desta página, esse material não estará mais disponível por esse valor.<br>
+          🕐 Não perca essa oportunidade de transformar seu desenvolvimento espiritual!
+        </p>
+      </div>
+
+      <div class="decorative-divider">✨ 🔮 ⭐ 🔮 ✨</div>
+
+      <!-- Guarantee -->
+      <div class="guarantee">
+        <h3 class="guarantee-title">🔒 Garantia de Confiança Total</h3>
+        <p class="guarantee-text">
+          📱 <strong>Entrega 100% Digital</strong> - Receba imediatamente após a compra<br>
+          🖥️ <strong>Compatível com qualquer dispositivo</strong> - Celular, tablet, computador<br>
+          📖 <strong>Acesso vitalício</strong> - Seu para sempre, consulte quando quiser<br>
+          🌟 <strong>Conteúdo de alta qualidade</strong> - Desenvolvido por especialistas
+        </p>
+      </div>
+
+      <!-- Final CTA -->
+      <a href="https://pay.cakto.com.br/pvx8zg2_542124" class="cta-button">
+        🚀 Quero aproveitar esta oportunidade AGORA! 🚀
+      </a>
+
+      <div style="text-align: center; margin-top: 40px; color: #9ca3af; font-size: 0.9rem;">
+        <p>🔮 Desperte todo o seu potencial mediúnico com as ferramentas certas! ✨</p>
+      </div>
+    </div>
+  </body>
+</html>
